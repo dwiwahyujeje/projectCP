@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="langit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dfe8d0"/><stop offset="1" stop-color="#f1f4ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#langit)"/>
+  <circle cx="540" cy="86" r="34" fill="#f3e9b8" opacity=".9"/>
+  <ellipse cx="130" cy="96" rx="60" ry="16" fill="#fff" opacity=".75"/>
+  <ellipse cx="170" cy="86" rx="40" ry="13" fill="#fff" opacity=".75"/>
+  <ellipse cx="420" cy="130" rx="52" ry="13" fill="#fff" opacity=".6"/>
+  <rect y="338" width="640" height="82" fill="#b9c79b"/>
+  <rect y="338" width="640" height="8" fill="#a7b788"/>
+  <path d="M0 338 Q160 310 320 338 T640 338 V346 H0Z" fill="#c6d3a9"/>
+  <!-- gedung -->
+  <rect x="150" y="196" width="340" height="144" fill="#f7f4ea"/>
+  <rect x="150" y="196" width="340" height="10" fill="#e4dfcd"/>
+  <polygon points="130,198 320,120 510,198" fill="#6b8a45"/>
+  <polygon points="150,198 320,128 490,198" fill="#7a9a52"/>
+  <rect x="290" y="150" width="60" height="44" rx="4" fill="#f7f4ea"/>
+  <circle cx="320" cy="170" r="13" fill="#e6ebdc" stroke="#6b8a45" stroke-width="4"/>
+  <path d="M320 163v7h6" stroke="#6b8a45" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- jendela -->
+  <g fill="#cfe0dd" stroke="#8aa39d" stroke-width="3">
+    <rect x="176" y="226" width="52" height="46" rx="3"/><rect x="246" y="226" width="52" height="46" rx="3"/>
+    <rect x="342" y="226" width="52" height="46" rx="3"/><rect x="412" y="226" width="52" height="46" rx="3"/>
+  </g>
+  <g stroke="#8aa39d" stroke-width="2">
+    <path d="M202 226v46M176 249h52M272 226v46M246 249h52M368 226v46M342 249h52M438 226v46M412 249h52"/>
+  </g>
+  <!-- pintu -->
+  <rect x="296" y="268" width="48" height="72" rx="4" fill="#5d7a3e"/>
+  <rect x="302" y="276" width="16" height="64" fill="#7a9a52"/><rect x="322" y="276" width="16" height="64" fill="#7a9a52"/>
+  <rect x="280" y="338" width="80" height="8" rx="2" fill="#e4dfcd"/>
+  <!-- tiang bendera -->
+  <rect x="96" y="150" width="5" height="190" fill="#8b9a73"/>
+  <rect x="101" y="152" width="34" height="11" fill="#d9534f"/><rect x="101" y="163" width="34" height="11" fill="#fff"/>
+  <!-- pohon -->
+  <rect x="544" y="276" width="10" height="64" fill="#8a7455"/>
+  <circle cx="549" cy="262" r="38" fill="#7a9a52"/><circle cx="526" cy="282" r="26" fill="#6b8a45"/><circle cx="574" cy="284" r="24" fill="#6b8a45"/>
+  <circle cx="64" cy="318" r="22" fill="#6b8a45"/><circle cx="90" cy="326" r="16" fill="#7a9a52"/>
+</svg>
